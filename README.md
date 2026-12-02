@@ -122,6 +122,7 @@
 | [**Altern**](https://altern.ai) | Find almost anything related to AI |
 | [**AI For Developers**](https://aifordevelopers.io) | Curated AI SDKs, copilots, and APIs to supercharge your dev workflow |
 | [**There's An AI**](https://theresanai.com) | The best AI Tools Directory |
+| [**Botstest**](https://botstest.com/) | Specialist robotics and embodied AI catalog for development tools, models, datasets, and robot profiles; public resource submissions are available. |
 | [**Future Tools**](https://futuretools.io) | Stay up-to-date on AI Tools |
 | [**Toolkitly**](https://toolkitly.com) | Your Go-To Platform for Tech Tool Discussions, Innovations & Real-Time Updates |
 
