@@ -186,6 +186,7 @@
 | [**SaaS Genius**](https://saasgenius.com) | Discover and compare SaaS tools |
 | [**Open SaaS Directory**](https://opensaasdirectory.com) | Open source and self-hosted SaaS alternatives |
 | [**Software Select**](https://softwareselect.com) | Discover SaaS tools |
+| [**Findstack**](https://www.findstack.com) | Software directory for comparing SaaS and AI tools by reviews, pricing and features; free submissions |
 
 ---
 
