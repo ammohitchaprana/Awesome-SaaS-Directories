@@ -36,6 +36,7 @@
 - [⚙️ Business Operations Directories](#%EF%B8%8F-business-operations-saas-directories)
 - [🎉 Bonus Platforms](#-bonus-platforms)
 - [🤝 Contributing](#-contributing)
+- [LaunchFilter](https://launchfilter.com) - Audited database of 845 startup directories (363 clean no-badge pool) with Ahrefs DR, traffic trends, and a stateless MCP server for AI coding agents.
 
 ---
 
