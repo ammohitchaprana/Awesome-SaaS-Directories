@@ -85,6 +85,7 @@
 | [**Capterra**](https://capterra.com) | Comprehensive software listing and reviews |
 | [**GetApp**](https://getapp.com) | Discover and compare software tools |
 | [**Trustpilot**](https://trustpilot.com) | Collect customer reviews to establish trust |
+| [**Hecton**](https://hecton.pro) | Monthly product index capped at 100 verified launches; one-time listing from $10, no subscription |
 
 ---
 
@@ -239,3 +240,4 @@ Have a platform to add? Here's how:
 **Sponsored by ⚡ [xHost.live](https://xhost.live)**
 
 </div>
+ 
