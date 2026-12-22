@@ -123,6 +123,7 @@
 | [**AI For Developers**](https://aifordevelopers.io) | Curated AI SDKs, copilots, and APIs to supercharge your dev workflow |
 | [**There's An AI**](https://theresanai.com) | The best AI Tools Directory |
 | [**Future Tools**](https://futuretools.io) | Stay up-to-date on AI Tools |
+| [**Tool Index**](https://toolindex.net) | Curated directory of AI tools, SaaS and developer software |
 | [**Toolkitly**](https://toolkitly.com) | Your Go-To Platform for Tech Tool Discussions, Innovations & Real-Time Updates |
 
 ---
