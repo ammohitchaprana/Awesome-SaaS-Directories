@@ -96,6 +96,7 @@
 | [**Zapier Directory**](https://zapier.com/apps) | Tools integrated with Zapier |
 | [**B2B Stack**](https://b2bstack.com) | SaaS tools for B2B use |
 | [**TapRefer**](https://taprefer.com) | Biggest directory of affiliate programs |
+| [**MCSets**](https://mcsets.com) | DR 62 Game & Creator Infrastructure Directory (game hosting, payments, DDoS, AI game dev, creator tools). Free/paid listing |
 
 ---
 
