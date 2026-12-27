@@ -106,6 +106,7 @@
 | [**BetaList**](https://betalist.com) | Showcase early-stage startups |
 | [**Indie Hackers**](https://indiehackers.com) | Community of bootstrapped SaaS founders |
 | [**StartupBase**](https://startupbase.io) | A directory for makers to showcase startups |
+| [**CodeTrendy**](https://codetrendy.com) | A directory where builders list and discover new startups and dev tools |
 | [**Launching Next**](https://launchingnext.com) | List your new startup for early adopters |
 | [**SideProjectors**](https://sideprojectors.com) | A hub for SaaS side projects |
 | [**IndieProducts.io**](https://indieproducts.io) | A directory for Indie products, Solopreneurs and Buildinpublic makers |
