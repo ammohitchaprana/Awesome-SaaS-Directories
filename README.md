@@ -63,6 +63,7 @@
 | 16 | [**Startup Stash**](https://startupstash.com) | Curated tools and resources for startups |
 | 17 | [**Firsto Contact**](https://firstocontact.com) | Reach your first users fast |
 | 18 | [**Lab Startups**](https://labstartups.com) | Directory for early-stage lab startups |
+| 19 | [**RankInPublic**](https://rankinpublic.xyz/agents) | Curated SaaS directory & weekly tournament launchpad (DR 55) with keyless Agent API (`/api/agent/submit`) |
 | 19 | [**Toolfolio**](https://toolfolio.io) | Curated collection of tools for builders |
 | 20 | [**PeerPush**](https://peerpush.net) | Build in Public, Discover & Share Innovative Products |
 | 21 | [**AlternativeTo**](https://alternativeto.net) | Crowdsourced software recommendations |
