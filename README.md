@@ -93,6 +93,7 @@
 | Platform | Description |
 |----------|-------------|
 | [**SaaSHub**](https://saashub.com) | Independent SaaS marketplace |
+| [**Altworthy**](https://altworthy.com/submit) | Independent alternatives to Big Tech apps, with ownership checks |
 | [**Zapier Directory**](https://zapier.com/apps) | Tools integrated with Zapier |
 | [**B2B Stack**](https://b2bstack.com) | SaaS tools for B2B use |
 | [**TapRefer**](https://taprefer.com) | Biggest directory of affiliate programs |
