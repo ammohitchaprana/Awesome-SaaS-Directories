@@ -96,6 +96,7 @@
 | [**Zapier Directory**](https://zapier.com/apps) | Tools integrated with Zapier |
 | [**B2B Stack**](https://b2bstack.com) | SaaS tools for B2B use |
 | [**TapRefer**](https://taprefer.com) | Biggest directory of affiliate programs |
+| [**AffiliList**](https://www.affililist.com/submit) | Curated directory of 1,000+ verified SaaS and tech affiliate programs |
 
 ---
 
