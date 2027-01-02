@@ -241,4 +241,3 @@ Have a platform to add? Here's how:
 **Sponsored by ⚡ [xHost.live](https://xhost.live)**
 
 </div>
-| [**LaunchMori**](https://launchmori.com) | Daily launch directory for makers - free listing, community votes, Coming Soon pages and a live badge. 
