@@ -89,6 +89,7 @@
 ---
 
 ## 🏅 Specialized SaaS Directories
+- [WhiteLabelSaaS](https://whitelabelsaas.io) - Curated directory of 90+ white-label SaaS platforms for agencies with wholesale margin audits and free verified vendor listings.
 
 | Platform | Description |
 |----------|-------------|
