@@ -85,6 +85,8 @@
 | [**Capterra**](https://capterra.com) | Comprehensive software listing and reviews |
 | [**GetApp**](https://getapp.com) | Discover and compare software tools |
 | [**Trustpilot**](https://trustpilot.com) | Collect customer reviews to establish trust |
+| [**LaunchMori**](https://launchmori.com) | Daily launch directory for makers — free listing, community votes, Coming Soon pages and a live badge. Optional Publish now $14; Spotlight $49/7 days and Featured $129/30 days for published listings. |
+
 
 ---
 
